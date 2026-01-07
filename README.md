@@ -1,3 +1,15 @@
+# Start the project
+
+Build:
+
+```bash
+npm run build
+```
+Run dev:
+```bash
+npm run dev
+```
+
 # min-ts-mcp-auth
 Minimal implementation of MCP server auth with TypeScript.
 
@@ -20,3 +32,13 @@ Not implemented (could be added):
 Use this code for experimentation only; harden before production.
 
 Note: This code was copied from [MCP TypeScript SDK Examples](https://github.com/modelcontextprotocol/typescript-sdk/tree/v1.x/src/examples)
+
+# Create a Server
+
+Create a Server using `create-mcp-server`:
+
+```bash
+npx @agentailor/create-mcp-server
+```
+
+Check the docs here: https://github.com/agentailor/create-mcp-server
